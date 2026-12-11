@@ -1,0 +1,15 @@
+{
+  "name": "victory-waves",
+  "owner": {
+    "name": "Victory Waves",
+    "url": "https://www.victorywaves.com"
+  },
+  "description": "The Victory Waves plugin for Claude Code: ask about your campaign's voters and progress in plain words.",
+  "plugins": [
+    {
+      "name": "victory-waves",
+      "source": "./",
+      "description": "Exact voter counts and breakdowns, canvass and phone bank progress, money raised and ad spend for your Victory Waves campaign."
+    }
+  ]
+}
