@@ -1,8 +1,8 @@
 {
   "name": "victory-waves",
   "displayName": "Victory Waves",
-  "version": "0.1.0",
-  "description": "Exact voter counts and breakdowns, canvass and phone bank progress, money raised and ad spend for your Victory Waves campaign. No voter file rows leave.",
+  "version": "0.1.1",
+  "description": "Read-only research on your Victory Waves campaign's data: exact voter counts and breakdowns, canvass and phone bank progress, and money raised. No voter file rows leave.",
   "author": {
     "name": "Victory Waves",
     "email": "info@victorywaves.com",
@@ -16,11 +16,11 @@
   "privacyPolicyUrl": "https://www.victorywaves.com/legal/privacy-policy",
   "termsOfServiceUrl": "https://www.victorywaves.com/legal/terms",
   "keywords": [
+    "research",
+    "analytics",
     "campaigns",
     "voters",
-    "canvassing",
-    "phone banking",
-    "fundraising",
-    "elections"
+    "elections",
+    "fundraising"
   ]
 }

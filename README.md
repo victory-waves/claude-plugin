@@ -1,13 +1,13 @@
 # Victory Waves for Claude
 
-Ask about your campaign's voters and progress in plain words, from Claude Code or claude.ai. Victory Waves answers with exact counts and breakdowns from your own campaign's data.
+A read-only research tool for your Victory Waves campaign data. Ask in plain words, from Claude Code or claude.ai, and get exact counts and breakdowns from your own campaign's data.
 
-- **Voters and lists:** how many voters match an audience you describe, broken down by age, party, city, district or another field; your saved lists; save a new audience as a list.
+- **Voters and lists:** how many voters match a group you describe, broken down by age, party, city, district or another field; and your saved lists.
 - **Field:** doors, calls and texts logged, support levels, and canvass turf and phone bank progress.
-- **Money and ads:** donations by month and source, and Meta ad spend and reach.
+- **Money:** donations by month and source.
 - **Plan:** your canvass and call scripts and strategy documents.
 
-Counts and breakdowns only: no tool returns a voter's name, address or phone number, and no voter file rows leave Victory Waves. Donor names appear only when you ask for them. Every tool only reads, except saving a list.
+Counts and breakdowns only: no tool returns a voter's name, address or phone number, and no voter file rows leave Victory Waves. Donor names appear only when you ask for them. Every tool only reads.
 
 ## Who can connect
 
@@ -26,8 +26,8 @@ Then run `/mcp`, pick **victory-waves** and sign in. Your browser opens the Vict
 
 The plugin adds the Victory Waves MCP server (`https://www.victorywaves.com/api/mcp`) and two skills:
 
-- `voter-counts`: counting and breaking down an audience, and saving it as a list.
-- `campaign-progress`: doors, calls, turfs, phone banks, money raised, ad spend and the dashboard summary.
+- `voter-counts`: counting and breaking down a group of voters.
+- `campaign-progress`: doors, calls, turfs, phone banks, money raised and the dashboard summary.
 
 ## Use it in claude.ai or the Claude desktop app
 
