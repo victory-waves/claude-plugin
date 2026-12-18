@@ -1,7 +1,7 @@
 {
   "name": "victory-waves",
   "displayName": "Victory Waves",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "Read-only research on your Victory Waves campaign's data: exact voter counts and breakdowns, canvass and phone bank progress, and money raised. No voter file rows leave.",
   "author": {
     "name": "Victory Waves",
