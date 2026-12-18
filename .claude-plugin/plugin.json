@@ -1,7 +1,7 @@
 {
   "name": "victory-waves",
   "displayName": "Victory Waves",
-  "version": "0.1.1",
+  "version": "0.1.7",
   "description": "Read-only research on your Victory Waves campaign's data: exact voter counts and breakdowns, canvass and phone bank progress, and money raised. No voter file rows leave.",
   "author": {
     "name": "Victory Waves",
@@ -9,18 +9,23 @@
     "url": "https://www.victorywaves.com"
   },
   "license": "MIT",
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./icon.png",
   "homepage": "https://www.victorywaves.com/help/mcp",
   "documentationUrl": "https://www.victorywaves.com/help/mcp",
-  "supportUrl": "mailto:info@victorywaves.com",
+  "supportUrl": "https://www.victorywaves.com/help/mcp#support",
   "privacyPolicyUrl": "https://www.victorywaves.com/legal/privacy-policy",
   "termsOfServiceUrl": "https://www.victorywaves.com/legal/terms",
   "keywords": [
     "research",
     "analytics",
+    "political campaigns",
     "campaigns",
     "voters",
+    "voter data",
     "elections",
-    "fundraising"
+    "field data",
+    "canvassing results",
+    "fundraising",
+    "campaign finance"
   ]
 }

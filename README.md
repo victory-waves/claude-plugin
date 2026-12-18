@@ -1,11 +1,14 @@
 # Victory Waves for Claude
 
+[Get it in the Claude plugin directory](https://claude.ai/plugins/id/e0dadbeb-52e9-4449-b447-413bc3fba52b%40anthropic-plugin-directory)
+
 A read-only research tool for your Victory Waves campaign data. Ask in plain words, from Claude Code or claude.ai, and get exact counts and breakdowns from your own campaign's data.
 
 - **Voters and lists:** how many voters match a group you describe, broken down by age, party, city, district or another field; and your saved lists.
 - **Field:** doors, calls and texts logged, support levels, and canvass turf and phone bank progress.
 - **Money:** donations by month and source.
 - **Plan:** your canvass and call scripts and strategy documents.
+- **Elections:** how often an office is elected, its next election and its prime election years; and who is running in a primary, looked up on the web.
 
 Counts and breakdowns only: no tool returns a voter's name, address or phone number, and no voter file rows leave Victory Waves. Donor names appear only when you ask for them. Every tool only reads.
 
@@ -24,10 +27,12 @@ In Claude Code:
 
 Then run `/mcp`, pick **victory-waves** and sign in. Your browser opens the Victory Waves sign-in; choose Allow.
 
-The plugin adds the Victory Waves MCP server (`https://www.victorywaves.com/api/mcp`) and two skills:
+The plugin adds the Victory Waves MCP server (`https://www.victorywaves.com/api/mcp`) and four skills:
 
 - `voter-counts`: counting and breaking down a group of voters.
 - `campaign-progress`: doors, calls, turfs, phone banks, money raised and the dashboard summary.
+- `election-rules`: election years and prime voters. Victory Waves doesn't record which primaries were held, so this skill has Claude look that up on the web, with the office, the place, the party and the year. For a race that had none, it looks one level up in the same year, then at the next earlier election.
+- `who-is-running`: who is running in a primary, with a link for every candidate. Victory Waves has no list of candidates, so this skill has Claude look them up on the web, with the office, the place, the state, the party, the year and the candidates' names.
 
 ## Use it in claude.ai or the Claude desktop app
 
